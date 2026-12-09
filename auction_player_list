@@ -1,0 +1,37 @@
+[
+  { "id": 1, "set": "BA1", "name": "Bevon Jacobs", "country": "New Zealand", "isOverseas": true, "role": "Batter", "capped": true, "basePrice": 2.0 },
+  { "id": 2, "set": "BA1", "name": "Daryl Mitchell", "country": "New Zealand", "isOverseas": true, "role": "Batter", "capped": true, "basePrice": 2.0 },
+  { "id": 3, "set": "BA1", "name": "Jake Fraser-McGurk", "country": "Australia", "isOverseas": true, "role": "Batter", "capped": true, "basePrice": 2.0 },
+  { "id": 4, "set": "BA1", "name": "Karun Nair", "country": "India", "isOverseas": false, "role": "Batter", "capped": true, "basePrice": 0.75 },
+  { "id": 5, "set": "BA1", "name": "Pathum Nissanka", "country": "Sri Lanka", "isOverseas": true, "role": "Batter", "capped": true, "basePrice": 0.75 },
+  { "id": 6, "set": "BA1", "name": "Shimron Hetmyer", "country": "West Indies", "isOverseas": true, "role": "Batter", "capped": true, "basePrice": 2.0 },
+  { "id": 7, "set": "BA1", "name": "Sineth Jayawardena", "country": "Sri Lanka", "isOverseas": true, "role": "Batter", "capped": true, "basePrice": 0.75 },
+
+  { "id": 8, "set": "AL1", "name": "Ben Stokes", "country": "England", "isOverseas": true, "role": "All-Rounder", "capped": true, "basePrice": 2.0 },
+  { "id": 9, "set": "AL1", "name": "Deepak Hooda", "country": "India", "isOverseas": false, "role": "All-Rounder", "capped": true, "basePrice": 0.75 },
+  { "id": 10, "set": "AL1", "name": "Dian Forrester", "country": "South Africa", "isOverseas": true, "role": "All-Rounder", "capped": true, "basePrice": 0.75 },
+  { "id": 11, "set": "AL1", "name": "Duan Jansen", "country": "South Africa", "isOverseas": true, "role": "All-Rounder", "capped": true, "basePrice": 1.0 },
+  { "id": 12, "set": "AL1", "name": "Nathan Smith", "country": "New Zealand", "isOverseas": true, "role": "All-Rounder", "capped": true, "basePrice": 1.0 },
+  { "id": 13, "set": "AL1", "name": "Rachin Ravindra", "country": "New Zealand", "isOverseas": true, "role": "All-Rounder", "capped": true, "basePrice": 2.0 },
+  { "id": 14, "set": "AL1", "name": "Shamar Springer", "country": "West Indies", "isOverseas": true, "role": "All-Rounder", "capped": true, "basePrice": 0.75 },
+  { "id": 15, "set": "AL1", "name": "Wanindu Hasaranga", "country": "Sri Lanka", "isOverseas": true, "role": "All-Rounder", "capped": true, "basePrice": 2.0 },
+
+  { "id": 16, "set": "WK1", "name": "Connor Esterhuizen", "country": "South Africa", "isOverseas": true, "role": "Wicketkeeper", "capped": true, "basePrice": 0.75 },
+  { "id": 17, "set": "WK1", "name": "Kusal Mendis", "country": "Sri Lanka", "isOverseas": true, "role": "Wicketkeeper", "capped": true, "basePrice": 1.0 },
+  { "id": 18, "set": "WK1", "name": "Rahul Tripathi", "country": "India", "isOverseas": false, "role": "Wicketkeeper", "capped": true, "basePrice": 0.75 },
+  { "id": 19, "set": "WK1", "name": "Shai Hope", "country": "West Indies", "isOverseas": true, "role": "Wicketkeeper", "capped": true, "basePrice": 2.0 },
+
+  { "id": 20, "set": "FA1", "name": "Akash Deep", "country": "India", "isOverseas": false, "role": "Bowler", "capped": true, "basePrice": 1.0 },
+  { "id": 21, "set": "FA1", "name": "Anrich Nortje", "country": "South Africa", "isOverseas": true, "role": "Bowler", "capped": true, "basePrice": 2.0 },
+  { "id": 22, "set": "FA1", "name": "Avesh Khan", "country": "India", "isOverseas": false, "role": "Bowler", "capped": true, "basePrice": 2.0 },
+  { "id": 23, "set": "FA1", "name": "Deepak Chahar", "country": "India", "isOverseas": false, "role": "Bowler", "capped": true, "basePrice": 2.0 },
+  { "id": 24, "set": "FA1", "name": "Jaydev Unadkat", "country": "India", "isOverseas": false, "role": "Bowler", "capped": true, "basePrice": 1.0 },
+  { "id": 25, "set": "FA1", "name": "Matheesha Pathirana", "country": "Sri Lanka", "isOverseas": true, "role": "Bowler", "capped": true, "basePrice": 2.0 },
+  { "id": 26, "set": "FA1", "name": "Trent Boult", "country": "New Zealand", "isOverseas": true, "role": "Bowler", "capped": true, "basePrice": 2.0 },
+  { "id": 27, "set": "FA1", "name": "Tushar Deshpande", "country": "India", "isOverseas": false, "role": "Bowler", "capped": true, "basePrice": 1.0 },
+
+  { "id": 28, "set": "SP1", "name": "Allah Mohammad Ghazanfar", "country": "Afghanistan", "isOverseas": true, "role": "Bowler", "capped": true, "basePrice": 1.5 },
+  { "id": 29, "set": "SP1", "name": "Arab Gul", "country": "Afghanistan", "isOverseas": true, "role": "Bowler", "capped": true, "basePrice": 0.75 },
+  { "id": 30, "set": "SP1", "name": "Maheesh Theekshana", "country": "Sri Lanka", "isOverseas": true, "role": "Bowler", "capped": true, "basePrice": 1.0 },
+  { "id": 31, "set": "SP1", "name": "Mujeeb Ur Rahman", "country": "Afghanistan", "isOverseas": true, "role": "Bowler", "capped": true, "basePrice": 2.0 }
+]
